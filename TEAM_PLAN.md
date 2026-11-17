@@ -21,13 +21,13 @@ Only step 4 blocks the others. Everything after it runs in parallel until the me
 
 Each owner keeps one dataset and one training loop, so nobody waits on anybody else after Part A.
 
-| Owner           | Parts                          | Tasks         | Points         | Notes                                                                                                                             |
-| --------------- | ------------------------------ | ------------- | -------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Owner 1: ______ | A + B (linear regression)      | 1–10          | 35             | A is about half a day of work but blocks everyone, so ship it by Nov 3. B uses only Diabetes.                                     |
-| Owner 2: ______ | C (logistic) + K=2 proof       | 11–16, 21     | 20 + part of D | Breast Cancer. Task 21 reuses Owner 3's softmax. *Optional:* class-imbalance bonus.                                               |
-| Owner 3: ______ | D (softmax) + multiclass hinge | 17–20, 22, 25 | 15 + part of E | Digits + Iris. Task 25 reuses the Task 18 mini-batch loop.                                                                        |
-| Owner 4: ______ | E (SVMs)                       | 23, 24, 26–28 | rest of E      | Breast Cancer + Digits. Mostly sklearn after 23–24. *Optional:* SMO bonus. Also the **reviewer**: reruns everyone's Verify cells. |
-| Everyone        | F                              | 30, 31        | 10             | Own row of the Task 30 table. Owner 2 drafts Task 31. Owner 1 runs the final merge.                                               |
+| Owner               | Parts                          | Tasks         | Points         | Notes                                                                                                                             |
+|---------------------| ------------------------------ | ------------- | -------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Owner 1: Abdelazziz | A + B (linear regression)      | 1–10          | 35             | A is about half a day of work but blocks everyone, so ship it by Nov 3. B uses only Diabetes.                                     |
+| Owner 2: Gaweesh    | C (logistic) + K=2 proof       | 11–16, 21     | 20 + part of D | Breast Cancer. Task 21 reuses Owner 3's softmax. *Optional:* class-imbalance bonus.                                               |
+| Owner 3: ______     | D (softmax) + multiclass hinge | 17–20, 22, 25 | 15 + part of E | Digits + Iris. Task 25 reuses the Task 18 mini-batch loop.                                                                        |
+| Owner 4: ______     | E (SVMs)                       | 23, 24, 26–28 | rest of E      | Breast Cancer + Digits. Mostly sklearn after 23–24. *Optional:* SMO bonus. Also the **reviewer**: reruns everyone's Verify cells. |
+| Everyone            | F                              | 30, 31        | 10             | Own row of the Task 30 table. Owner 2 drafts Task 31. Owner 1 runs the final merge.                                               |
 
 ---
 
